@@ -1,5 +1,5 @@
 - name: Run tests
-- run: PYTHONPATH=. pytest
+  run: PYTHONPATH=. pytest
 
 on:
   push:
