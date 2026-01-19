@@ -1,0 +1,12 @@
+name: Testing Job
+on:
+  schedule:
+    - cron: "11 14 19 1 1"
+  workflow_dispatch: # Allows manual triggering
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 22f3001170@ds.study.iitm.ac.in
+        run: echo "Hello World"
+        
